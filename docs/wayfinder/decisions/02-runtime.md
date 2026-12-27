@@ -9,7 +9,7 @@ assignee: Valkor95
 
 ## Question
 
-Which operating system versions, Python versions, and hardware limits must the converter support?
+Which operating system and Python versions must the converter support?
 
 ## Offline operation — 27.12.2026
 
@@ -23,4 +23,9 @@ Keep this decision open until we agree on the runtime and hardware limits.
 The developer approved [CPU-only operation](../../../REQUIREMENTS.md#first-version) to support computers without a dedicated GPU.
 Conversion can take longer on less powerful computers.
 For each target operating system, include an offline OCR check without GPU acceleration or GPU-specific dependencies.
-Memory limits and supported operating system and Python versions remain open.
+
+## Memory target — 28.12.2026
+
+The developer selected [8 GB of system RAM](../../../REQUIREMENTS.md#first-version) as the minimum target.
+To verify this target, measure peak memory use during CPU-only conversion of representative PDFs on a computer with 8 GB of RAM.
+Include scanned documents in the sample.

@@ -9,6 +9,7 @@
 - After setup, all application functions must work offline, including OCR.
 - All conversions, including OCR, must work on the central processing unit (CPU) alone.
 - Graphics processing unit (GPU) acceleration is optional. Installation must not require GPU-specific software.
+- Target computers with at least 8 GB of system RAM.
 - Keep document content on the local computer. Do not require external API keys.
 - Maintain one Python codebase. Use platform-independent Python APIs when possible.
 - Verify dependency compatibility on each target operating system.
