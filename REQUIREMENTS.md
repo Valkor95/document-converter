@@ -3,6 +3,10 @@
 ## First version
 
 - Convert one local PDF file to Markdown through a command-line interface (CLI).
+- Before conversion, verify that the source file exists and is a regular file.
+- Require a `.pdf` extension. Accept uppercase, lowercase, and mixed case.
+- Verify that the converter can read the file, that the file is not empty, and that it contains valid PDF data.
+- If validation fails, report the specific error and stop before creating output files or directories.
 - By default, save the Markdown file in the source PDF directory. Replace the `.pdf` extension with `.md`.
 - Let the user specify a different output directory through the CLI.
 - If the specified output directory does not exist, create it and all missing parent directories automatically.

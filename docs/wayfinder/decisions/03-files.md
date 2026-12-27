@@ -28,3 +28,10 @@ For example, if `exports/manual.md` exists, the command must preserve it and rep
 The developer approved [automatic directory creation](../../../REQUIREMENTS.md#first-version) so scripts can select a new output path without a separate setup step.
 For example, if the user selects `exports/manuals/` and neither directory exists, create `exports/` first, then `manuals/` inside it.
 If either step fails, report the error and leave the source PDF unchanged.
+
+## Source PDF validation — 28.12.2026
+
+The developer approved [source validation before conversion](../../../REQUIREMENTS.md#first-version).
+For example, a valid PDF named `manual.PdF` passes the extension check.
+A text file renamed to `manual.pdf` passes the extension check but fails the PDF data check.
+In the second case, report invalid PDF data and leave the output path unchanged.
