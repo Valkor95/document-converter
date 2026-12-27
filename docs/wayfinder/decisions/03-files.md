@@ -2,7 +2,8 @@
 parent: converter
 created: "27.12.2026"
 labels: ["wayfinder:grilling"]
-status: open
+status: closed
+closed: "28.12.2026"
 assignee: Valkor95
 ---
 # File handling and errors
@@ -35,3 +36,10 @@ The developer approved [source validation before conversion](../../../REQUIREMEN
 For example, a valid PDF named `manual.PdF` passes the extension check.
 A text file renamed to `manual.pdf` passes the extension check but fails the PDF data check.
 In the second case, report invalid PDF data and leave the output path unchanged.
+
+## Resolution — 28.12.2026
+
+The developer approved the [command-line error reporting rules](../../../REQUIREMENTS.md#command-line-error-reporting).
+Scripts can distinguish failures by exit code without parsing messages.
+For example, invalid PDF data gives exit code `3`. A permission error when reading the same path gives exit code `4`.
+The output, overwrite, directory creation, and validation decisions above complete the file handling requirements.
