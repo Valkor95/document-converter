@@ -28,6 +28,7 @@ Close the record and add a named link with a short summary below.
 ## Decisions so far
 
 - 27.12.2026 — [PDF input scope](decisions/01-input.md) includes all PDF types, including scanned and mixed documents.
+- 28.12.2026 — [Runtime and offline operation](decisions/02-runtime.md) defines offline, hardware, platform, and Python version requirements.
 
 ## Not yet specified
 
