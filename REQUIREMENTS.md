@@ -12,13 +12,27 @@
 - Target computers with at least 8 GB of system RAM.
 - Keep document content on the local computer. Do not require external API keys.
 - Maintain one Python codebase. Use platform-independent Python APIs when possible.
-- Verify dependency compatibility on each target operating system.
+- Verify dependency compatibility on each required operating system and processor architecture combination.
 - Automate tests and builds with GitHub Actions.
+
+## First-version platforms
+
+Support only releases that receive security updates. Limit Linux support to Ubuntu long-term support (LTS) releases and Fedora.
+
+| Operating system | x86-64 | ARM64 |
+| --- | --- | --- |
+| Ubuntu LTS | Required | Deferred |
+| Fedora | Required | Deferred |
+| Windows | Required | Deferred |
+| macOS | Required (Intel) | Required (Apple Silicon) |
+
+Exclude 32-bit systems. Confirm exact operating system versions after checking dependency compatibility.
 
 ## Extensions and distribution
 
 - Use PySide6 for the later desktop interface. Connect it to the same conversion core.
 - Permit new conversion formats without a rewrite of either interface.
 - After the application is stable, distribute platform-specific packages through GitHub Releases.
+- Provide `.deb` packages for Ubuntu and `.rpm` packages for Fedora.
 
 The [Wayfinder map](docs/wayfinder/MAP.md) tracks unresolved requirements.

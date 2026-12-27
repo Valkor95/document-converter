@@ -29,3 +29,10 @@ For each target operating system, include an offline OCR check without GPU accel
 The developer selected [8 GB of system RAM](../../../REQUIREMENTS.md#first-version) as the minimum target.
 To verify this target, measure peak memory use during CPU-only conversion of representative PDFs on a computer with 8 GB of RAM.
 Include scanned documents in the sample.
+
+## Platform support — 28.12.2026
+
+The developer approved the [first-version platforms](../../../REQUIREMENTS.md#first-version-platforms).
+The five required configurations cover both Mac processor families and limit the initial build and test workload.
+Check Python and compiled dependencies on each configuration before specifying exact operating system versions.
+If a required configuration fails a compatibility check, discuss alternatives before changing the support policy.
