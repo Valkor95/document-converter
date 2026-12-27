@@ -1,0 +1,41 @@
+---
+id: converter
+labels: ["wayfinder:map"]
+created: "27.12.2026"
+status: open
+---
+# Local Document Converter planning
+
+## Destination
+
+Agree on the [requirements](../../REQUIREMENTS.md), [architecture](../../ARCHITECTURE.md), and [roadmap](../../ROADMAP.md).
+Finish when the first version has small, testable iterations and no unresolved decisions that prevent implementation.
+
+## Notes
+
+Use Wayfinder. For discussions, use Grilling and Domain Modeling.
+Use the [glossary](../../GLOSSARY.md) for project terms.
+The [architecture](../../ARCHITECTURE.md) records the initial constraints. Candidate tools require separate approval.
+
+### Local Markdown tracker
+
+Each file in [Decisions](decisions/) is a child issue. Its filename without the extension is its permanent identifier.
+Select open records with no assignee and all prerequisites closed. Use filename order unless the developer selects another available record.
+Set the assignee before work. Resolve one discussion per session with the developer.
+Append a resolution comment with the choice, reason, evidence, consequences, and remaining uncertainty.
+Close the record and add a named link with a short summary below.
+
+## Decisions so far
+
+- 27.12.2026 — [PDF input scope](decisions/01-input.md) includes all PDF types, including scanned and mixed documents.
+
+## Not yet specified
+
+- Platform-specific constraints that emerge from the selected conversion engine.
+- Additional acceptance checks for document features found in representative files.
+- Detailed changes and dependencies within each first-version iteration.
+
+## Out of scope
+
+Application implementation, dependency installation, and packaging are outside this planning effort.
+Detailed plans for the desktop interface, batch conversion, and other formats belong to later work.

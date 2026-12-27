@@ -1,0 +1,18 @@
+# Local Document Converter requirements
+
+## First version
+
+- Convert one local PDF file to Markdown through a command-line interface (CLI).
+- Support all [PDF input types](docs/wayfinder/decisions/01-input.md). Use optical character recognition (OCR) for text on image-only pages.
+- Run conversion locally on Windows, Linux, and macOS.
+- Maintain one Python codebase. Use platform-independent Python APIs when possible.
+- Verify dependency compatibility on each target operating system.
+- Automate tests and builds with GitHub Actions.
+
+## Extensions and distribution
+
+- Use PySide6 for the later desktop interface. Connect it to the same conversion core.
+- Permit new conversion formats without a rewrite of either interface.
+- After the application is stable, distribute platform-specific packages through GitHub Releases.
+
+The [Wayfinder map](docs/wayfinder/MAP.md) tracks unresolved requirements.
