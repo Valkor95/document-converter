@@ -11,10 +11,14 @@
 - Adopted the [branch and pull request workflow](AGENTS.md#git-workflow).
 - Confirmed [offline operation after setup](REQUIREMENTS.md#first-version), including OCR.
 
+## 28.12.2026
+
+- Confirmed [CPU-only conversion](REQUIREMENTS.md#first-version), including OCR. GPU acceleration is optional.
+
 ### Current phase
 
 Planning. Implementation has not started.
 
 ### Current discussion
 
-[Runtime and offline operation](docs/wayfinder/decisions/02-runtime.md) remains open for hardware limits and supported operating system and Python versions.
+[Runtime and offline operation](docs/wayfinder/decisions/02-runtime.md) remains open for memory limits and supported operating system and Python versions.
