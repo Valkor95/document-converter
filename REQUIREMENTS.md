@@ -33,6 +33,9 @@
 Preserve the logical reading order of documents with multiple columns.
 Write the text in sequence without reproducing the visual column layout.
 
+Preserve the original heading hierarchy, text, and numbering. Support all six Markdown heading levels.
+Use the available PDF structure and formatting to identify headings. Bold text alone does not establish a heading.
+
 ## Command-line error reporting
 
 Send successful results to standard output (`stdout`). Send descriptive error messages to standard error (`stderr`).

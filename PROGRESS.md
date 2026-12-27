@@ -24,6 +24,7 @@
 - Approved [source PDF validation](docs/wayfinder/decisions/03-files.md#source-pdf-validation--28122026) before conversion or output creation.
 - Approved [command-line error reporting](REQUIREMENTS.md#command-line-error-reporting) and closed [File handling and errors](docs/wayfinder/decisions/03-files.md).
 - Approved [logical reading order](docs/wayfinder/decisions/04-quality.md#reading-order--28122026) for documents with multiple columns.
+- Approved [heading hierarchy](docs/wayfinder/decisions/04-quality.md#heading-hierarchy--28122026) for all six Markdown heading levels.
 
 ### Current phase
 
@@ -31,4 +32,4 @@ Planning. Implementation has not started.
 
 ### Next discussion
 
-[Markdown fidelity](docs/wayfinder/decisions/04-quality.md) continues with heading levels.
+[Markdown fidelity](docs/wayfinder/decisions/04-quality.md) continues with numbered and bulleted lists.
