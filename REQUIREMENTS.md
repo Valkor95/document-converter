@@ -28,6 +28,21 @@
 - Verify dependency compatibility on each required operating system and processor architecture combination.
 - Automate tests and builds with GitHub Actions.
 
+## Command-line error reporting
+
+Send successful results to standard output (`stdout`). Send descriptive error messages to standard error (`stderr`).
+Return the exit code that matches the outcome.
+
+| Exit code | Meaning |
+| --- | --- |
+| `0` | Successful conversion |
+| `1` | Unexpected error |
+| `2` | Invalid command-line arguments |
+| `3` | Invalid source PDF |
+| `4` | File system or permission error |
+| `5` | Conversion failure |
+| `6` | Output file already exists and the user did not specify `--overwrite` |
+
 ## First-version platforms
 
 Support only releases that receive security updates. Limit Linux support to Ubuntu long-term support (LTS) releases and Fedora.
