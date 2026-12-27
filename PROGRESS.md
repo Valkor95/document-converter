@@ -19,6 +19,7 @@
 - Approved the [Python version policy](docs/wayfinder/decisions/02-runtime.md#resolution--28122026). Exact versions still require compatibility checks.
 
 - Approved the [default output location and custom output directory](docs/wayfinder/decisions/03-files.md#output-location--28122026).
+- Approved [overwrite protection](docs/wayfinder/decisions/03-files.md#overwrite-protection--28122026) for existing output files.
 
 ### Current phase
 
@@ -26,4 +27,4 @@ Planning. Implementation has not started.
 
 ### Next discussion
 
-[File handling and errors](docs/wayfinder/decisions/03-files.md) continues with overwrite protection.
+[File handling and errors](docs/wayfinder/decisions/03-files.md) continues with missing output directories.
