@@ -56,6 +56,11 @@ Convert internal links to Markdown anchors when possible.
 If the destination is unknown, keep the original text without a link.
 Make no network requests during conversion. Do not run executable PDF actions or include them in the output.
 
+Extract images to a local directory beside the Markdown file. Replace the `.md` extension with `_assets` to name this directory.
+Create the directory only when saving images. Use consistent file names, such as `image_001.png` and `image_002.jpg`.
+Use paths relative to the Markdown file. Keep images in the original reading order.
+Use available image descriptions as alternative text. Preserve the original image quality when possible.
+
 ## Command-line error reporting
 
 Send successful results to standard output (`stdout`). Send descriptive error messages to standard error (`stderr`).

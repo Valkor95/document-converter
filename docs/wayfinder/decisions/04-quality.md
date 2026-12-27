@@ -61,6 +61,17 @@ For the acceptance check, use a document with the following examples.
 
 Check that conversion makes no network requests and that executable actions do not run or appear in the output.
 
+## Image extraction — 28.12.2026
+
+The developer approved the [image extraction requirements](../../../REQUIREMENTS.md#markdown-fidelity).
+Relative paths let users move the Markdown file and its image directory together.
+
+For the acceptance check, use a PDF with a diagram between two paragraphs and the description “System architecture”.
+Select `exports/` as the output directory for `manual.pdf`.
+Expect `![System architecture](manual_assets/image_001.png)` between the paragraphs in `exports/manual.md` for a PNG diagram.
+Move the Markdown file and its image directory together. Check that the diagram still appears.
+For a text-only PDF, check that the converter creates no image directory.
+
 ## Blocked by
 
 - [PDF input scope](01-input.md)
