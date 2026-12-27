@@ -20,6 +20,7 @@
 
 - Approved the [default output location and custom output directory](docs/wayfinder/decisions/03-files.md#output-location--28122026).
 - Approved [overwrite protection](docs/wayfinder/decisions/03-files.md#overwrite-protection--28122026) for existing output files.
+- Approved [automatic creation of missing output directories](docs/wayfinder/decisions/03-files.md#missing-output-directories--28122026).
 
 ### Current phase
 
@@ -27,4 +28,4 @@ Planning. Implementation has not started.
 
 ### Next discussion
 
-[File handling and errors](docs/wayfinder/decisions/03-files.md) continues with missing output directories.
+[File handling and errors](docs/wayfinder/decisions/03-files.md) continues with source PDF validation.

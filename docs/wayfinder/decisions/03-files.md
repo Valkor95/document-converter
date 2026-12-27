@@ -22,3 +22,9 @@ If the user selects `exports/`, the output is `exports/manual.md`.
 The developer approved [explicit permission for file replacement](../../../REQUIREMENTS.md#first-version) to prevent accidental data loss.
 The same rule applies to the default directory and any directory the user selects.
 For example, if `exports/manual.md` exists, the command must preserve it and report an error unless the user specifies `--overwrite`.
+
+## Missing output directories — 28.12.2026
+
+The developer approved [automatic directory creation](../../../REQUIREMENTS.md#first-version) so scripts can select a new output path without a separate setup step.
+For example, if the user selects `exports/manuals/` and neither directory exists, create `exports/` first, then `manuals/` inside it.
+If either step fails, report the error and leave the source PDF unchanged.
