@@ -29,6 +29,14 @@ For the acceptance check, use a PDF with a title, numbered headings, and bold te
 For this example, the expected Markdown headings are `# Manual`, `## 1 Setup`, `### 1.1 Installation`, and `#### 1.1.1 Windows`.
 Check levels five and six with two deeper headings. The bold text must remain part of the paragraph.
 
+## Numbered and bulleted lists — 28.12.2026
+
+The developer approved the [list requirements](../../../REQUIREMENTS.md#markdown-fidelity).
+For the acceptance check, use a numbered list that starts at 3 and contains a nested bulleted list.
+Wrap the first bullet across two lines in the PDF. Include the sentence “Version 2.1 is available.” after the list.
+The Markdown must keep items 3 and 4 at the same level and the bullets under item 3.
+The wrapped text must form one bullet. The sentence after the list must remain a separate paragraph.
+
 ## Blocked by
 
 - [PDF input scope](01-input.md)

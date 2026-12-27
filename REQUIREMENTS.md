@@ -36,6 +36,10 @@ Write the text in sequence without reproducing the visual column layout.
 Preserve the original heading hierarchy, text, and numbering. Support all six Markdown heading levels.
 Use the available PDF structure and formatting to identify headings. Bold text alone does not establish a heading.
 
+Preserve numbered and bulleted lists, including nesting and combinations of both types.
+Keep the original numbering when possible. Join wrapped lines within the same list item.
+Distinguish list markers from ordinary punctuation.
+
 ## Command-line error reporting
 
 Send successful results to standard output (`stdout`). Send descriptive error messages to standard error (`stderr`).

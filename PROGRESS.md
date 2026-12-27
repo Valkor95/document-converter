@@ -25,6 +25,7 @@
 - Approved [command-line error reporting](REQUIREMENTS.md#command-line-error-reporting) and closed [File handling and errors](docs/wayfinder/decisions/03-files.md).
 - Approved [logical reading order](docs/wayfinder/decisions/04-quality.md#reading-order--28122026) for documents with multiple columns.
 - Approved [heading hierarchy](docs/wayfinder/decisions/04-quality.md#heading-hierarchy--28122026) for all six Markdown heading levels.
+- Approved [numbered and bulleted lists](docs/wayfinder/decisions/04-quality.md#numbered-and-bulleted-lists--28122026), including mixed and nested lists.
 
 ### Current phase
 
@@ -32,4 +33,4 @@ Planning. Implementation has not started.
 
 ### Next discussion
 
-[Markdown fidelity](docs/wayfinder/decisions/04-quality.md) continues with numbered and bulleted lists.
+[Markdown fidelity](docs/wayfinder/decisions/04-quality.md) continues with tables.
