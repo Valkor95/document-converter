@@ -11,6 +11,12 @@
 - Run tests, builds, linters, formatters, type checks, and Git history or change inspections only on request.
 - Use Simplified Technical English for project documents. Preserve identifiers and paths.
 
+## Git workflow
+
+1. Create a branch from `main` with the format `<type>/CV<four digits>/<short-hyphenated-description>`.
+2. Use the same type and identifier in the commit message, for example `feat: [CV0001] create UI core for desktop presentation`.
+3. Push the branch and open a pull request against `main`. Leave the merge to the reviewer.
+
 ## Documentation
 
 Use `DD.MM.YYYY` for dates in progress entries, decision records, headings, and dated filenames.

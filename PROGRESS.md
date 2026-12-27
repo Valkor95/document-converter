@@ -7,11 +7,14 @@
 - Added the [project overview](README.md).
 - Selected PySide6 for the future desktop interface.
 - Confirmed that the first version must support all [PDF input types](docs/wayfinder/decisions/01-input.md).
+- Published the initial plan on the [public GitHub repository](https://github.com/Valkor95/document-converter).
+- Adopted the [branch and pull request workflow](AGENTS.md#git-workflow).
+- Confirmed [offline operation after setup](REQUIREMENTS.md#first-version), including OCR.
 
 ### Current phase
 
 Planning. Implementation has not started.
 
-### Recommended next discussion
+### Current discussion
 
-[Runtime and offline operation](docs/wayfinder/decisions/02-runtime.md) will help determine which conversion and OCR tools can run locally.
+[Runtime and offline operation](docs/wayfinder/decisions/02-runtime.md) remains open for hardware limits and supported operating system and Python versions.

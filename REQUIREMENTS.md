@@ -5,6 +5,9 @@
 - Convert one local PDF file to Markdown through a command-line interface (CLI).
 - Support all [PDF input types](docs/wayfinder/decisions/01-input.md). Use optical character recognition (OCR) for text on image-only pages.
 - Run conversion locally on Windows, Linux, and macOS.
+- Permit dependency and model downloads during initial setup.
+- After setup, all application functions must work offline, including OCR.
+- Keep document content on the local computer. Do not require external API keys.
 - Maintain one Python codebase. Use platform-independent Python APIs when possible.
 - Verify dependency compatibility on each target operating system.
 - Automate tests and builds with GitHub Actions.
