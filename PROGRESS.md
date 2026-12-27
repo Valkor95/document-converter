@@ -23,6 +23,7 @@
 - Approved [automatic creation of missing output directories](docs/wayfinder/decisions/03-files.md#missing-output-directories--28122026).
 - Approved [source PDF validation](docs/wayfinder/decisions/03-files.md#source-pdf-validation--28122026) before conversion or output creation.
 - Approved [command-line error reporting](REQUIREMENTS.md#command-line-error-reporting) and closed [File handling and errors](docs/wayfinder/decisions/03-files.md).
+- Approved [logical reading order](docs/wayfinder/decisions/04-quality.md#reading-order--28122026) for documents with multiple columns.
 
 ### Current phase
 
@@ -30,4 +31,4 @@ Planning. Implementation has not started.
 
 ### Next discussion
 
-[Markdown fidelity](docs/wayfinder/decisions/04-quality.md) starts with reading order in documents with multiple columns.
+[Markdown fidelity](docs/wayfinder/decisions/04-quality.md) continues with heading levels.

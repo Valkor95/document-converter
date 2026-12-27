@@ -28,6 +28,11 @@
 - Verify dependency compatibility on each required operating system and processor architecture combination.
 - Automate tests and builds with GitHub Actions.
 
+## Markdown fidelity
+
+Preserve the logical reading order of documents with multiple columns.
+Write the text in sequence without reproducing the visual column layout.
+
 ## Command-line error reporting
 
 Send successful results to standard output (`stdout`). Send descriptive error messages to standard error (`stderr`).
