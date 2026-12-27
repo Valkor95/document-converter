@@ -16,4 +16,9 @@ How should the command-line interface validate input, select output paths, preve
 The developer approved the [output location rules](../../../REQUIREMENTS.md#first-version).
 For example, the default output for `documents/manual.pdf` is `documents/manual.md`, even when the user runs the command from another directory.
 If the user selects `exports/`, the output is `exports/manual.md`.
-The behavior when the output file already exists remains open.
+
+## Overwrite protection — 28.12.2026
+
+The developer approved [explicit permission for file replacement](../../../REQUIREMENTS.md#first-version) to prevent accidental data loss.
+The same rule applies to the default directory and any directory the user selects.
+For example, if `exports/manual.md` exists, the command must preserve it and report an error unless the user specifies `--overwrite`.
