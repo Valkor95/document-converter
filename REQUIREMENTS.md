@@ -50,6 +50,12 @@ Use Markdown for simple tables. Embed an HTML table in the Markdown file if a ta
 Keep cell contents, row and column order, merged cells, and the relationships between headers and cells.
 Keep text formatting within cells when possible.
 
+Keep the original link text and destination for external hyperlinks, including email links.
+Use `mailto:` for email addresses and angle brackets for visible URLs.
+Convert internal links to Markdown anchors when possible.
+If the destination is unknown, keep the original text without a link.
+Make no network requests during conversion. Do not run executable PDF actions or include them in the output.
+
 ## Command-line error reporting
 
 Send successful results to standard output (`stdout`). Send descriptive error messages to standard error (`stderr`).
