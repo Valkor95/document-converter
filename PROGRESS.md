@@ -15,6 +15,7 @@
 
 - Confirmed [CPU-only conversion](REQUIREMENTS.md#first-version), including OCR. GPU acceleration is optional.
 - Set the [minimum system RAM target](REQUIREMENTS.md#first-version) to 8 GB.
+- Confirmed the [operating systems and processor architectures](REQUIREMENTS.md#first-version-platforms) for the first version.
 
 ### Current phase
 
@@ -22,4 +23,4 @@ Planning. Implementation has not started.
 
 ### Current discussion
 
-[Runtime and offline operation](docs/wayfinder/decisions/02-runtime.md) remains open for supported operating system and Python versions.
+[Runtime and offline operation](docs/wayfinder/decisions/02-runtime.md) remains open for Python version selection and compatibility checks for specific operating system releases.
