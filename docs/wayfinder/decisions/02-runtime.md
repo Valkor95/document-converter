@@ -2,14 +2,15 @@
 parent: converter
 created: "27.12.2026"
 labels: ["wayfinder:grilling"]
-status: open
+status: closed
+closed: "28.12.2026"
 assignee: Valkor95
 ---
 # Runtime and offline operation
 
 ## Question
 
-Which operating system and Python versions must the converter support?
+Which platform, hardware, offline operation, and Python version policies must guide dependency selection?
 
 ## Offline operation — 27.12.2026
 
@@ -36,3 +37,10 @@ The developer approved the [first-version platforms](../../../REQUIREMENTS.md#fi
 The five required configurations cover both Mac processor families and limit the initial build and test workload.
 Check Python and compiled dependencies on each configuration before specifying exact operating system versions.
 If a required configuration fails a compatibility check, discuss alternatives before changing the support policy.
+
+## Resolution — 28.12.2026
+
+The developer approved the [Python version policy](../../../REQUIREMENTS.md#first-version).
+One compatible stable release keeps the runtime consistent across all five configurations.
+An incompatible dependency can exclude a newer Python release.
+The [Python and operating system versions](10-versions.md) decision requires a compatibility review.
