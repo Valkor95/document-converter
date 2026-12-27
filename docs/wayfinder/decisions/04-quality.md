@@ -46,6 +46,21 @@ For the acceptance check, use a simple table and a second table with a merged he
 The first table must use Markdown. The second must use HTML with the merged header above both columns.
 Check that each value remains under the correct header in both tables.
 
+## Hyperlinks — 28.12.2026
+
+The developer approved the [hyperlink requirements](../../../REQUIREMENTS.md#markdown-fidelity).
+For the acceptance check, use a document with the following examples.
+
+| Source | Expected Markdown |
+| --- | --- |
+| Website link | `[Website](https://example.com)` |
+| Email link | `[Email](mailto:user@example.com)` |
+| Link to the Installation heading | `[Installation](#installation)` |
+| Visible URL | `<https://example.com>` |
+| Unknown destination labeled Appendix | `Appendix` |
+
+Check that conversion makes no network requests and that executable actions do not run or appear in the output.
+
 ## Blocked by
 
 - [PDF input scope](01-input.md)

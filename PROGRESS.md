@@ -27,6 +27,7 @@
 - Approved [heading hierarchy](docs/wayfinder/decisions/04-quality.md#heading-hierarchy--28122026) for all six Markdown heading levels.
 - Approved [numbered and bulleted lists](docs/wayfinder/decisions/04-quality.md#numbered-and-bulleted-lists--28122026), including mixed and nested lists.
 - Approved [Markdown for simple tables and embedded HTML for complex tables](docs/wayfinder/decisions/04-quality.md#tables--28122026).
+- Approved [hyperlink handling](docs/wayfinder/decisions/04-quality.md#hyperlinks--28122026) for external and internal links.
 
 ### Current phase
 
@@ -34,4 +35,4 @@ Planning. Implementation has not started.
 
 ### Next discussion
 
-[Markdown fidelity](docs/wayfinder/decisions/04-quality.md) continues with links.
+[Markdown fidelity](docs/wayfinder/decisions/04-quality.md) continues with images.
