@@ -40,6 +40,16 @@ Preserve numbered and bulleted lists, including nesting and combinations of both
 Keep the original numbering when possible. Join wrapped lines within the same list item.
 Distinguish list markers from ordinary punctuation.
 
+Use Markdown for simple tables. Embed an HTML table in the Markdown file if a table has any of these features.
+
+- Merged cells
+- Multiple header levels
+- Nested tables
+- Multiline cells
+
+Keep cell contents, row and column order, merged cells, and the relationships between headers and cells.
+Keep text formatting within cells when possible.
+
 ## Command-line error reporting
 
 Send successful results to standard output (`stdout`). Send descriptive error messages to standard error (`stderr`).

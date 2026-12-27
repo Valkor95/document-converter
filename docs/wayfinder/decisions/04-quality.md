@@ -37,6 +37,15 @@ Wrap the first bullet across two lines in the PDF. Include the sentence “Versi
 The Markdown must keep items 3 and 4 at the same level and the bullets under item 3.
 The wrapped text must form one bullet. The sentence after the list must remain a separate paragraph.
 
+## Tables — 28.12.2026
+
+The developer approved the [table format rules](../../../REQUIREMENTS.md#markdown-fidelity).
+Embedded HTML can represent a header that spans multiple columns.
+
+For the acceptance check, use a simple table and a second table with a merged header above two columns.
+The first table must use Markdown. The second must use HTML with the merged header above both columns.
+Check that each value remains under the correct header in both tables.
+
 ## Blocked by
 
 - [PDF input scope](01-input.md)
