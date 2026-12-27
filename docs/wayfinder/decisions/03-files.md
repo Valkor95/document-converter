@@ -3,10 +3,17 @@ parent: converter
 created: "27.12.2026"
 labels: ["wayfinder:grilling"]
 status: open
-assignee: null
+assignee: Valkor95
 ---
 # File handling and errors
 
 ## Question
 
 How should the command-line interface validate input, select output paths, prevent accidental overwrites, and report failures?
+
+## Output location — 28.12.2026
+
+The developer approved the [output location rules](../../../REQUIREMENTS.md#first-version).
+For example, the default output for `documents/manual.pdf` is `documents/manual.md`, even when the user runs the command from another directory.
+If the user selects `exports/`, the output is `exports/manual.md`.
+The behavior when the output file already exists remains open.

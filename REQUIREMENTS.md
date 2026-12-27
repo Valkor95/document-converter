@@ -3,6 +3,8 @@
 ## First version
 
 - Convert one local PDF file to Markdown through a command-line interface (CLI).
+- By default, save the Markdown file in the source PDF directory. Replace the `.pdf` extension with `.md`.
+- Let the user specify a different output directory through the CLI.
 - Support all [PDF input types](docs/wayfinder/decisions/01-input.md). Use optical character recognition (OCR) for text on image-only pages.
 - Run conversion locally on Windows, Linux, and macOS.
 - Permit dependency and model downloads during initial setup.
