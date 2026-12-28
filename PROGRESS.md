@@ -31,6 +31,7 @@
 - Approved [local image extraction](docs/wayfinder/decisions/04-quality.md#image-extraction--28122026) with relative paths and alternative text.
 - Approved [source code formatting](REQUIREMENTS.md#markdown-fidelity) and closed [Markdown fidelity](docs/wayfinder/decisions/04-quality.md).
 - Approved [test document selection and redistribution rules](docs/wayfinder/decisions/05-checks.md#test-documents--28122026).
+- Approved [separate checks for extraction, Markdown export, and complete conversion](docs/wayfinder/decisions/05-checks.md#conversion-verification--28122026).
 
 ### Current phase
 
@@ -38,4 +39,4 @@ Planning. Implementation has not started.
 
 ### Next discussion
 
-[Conversion acceptance checks](docs/wayfinder/decisions/05-checks.md) continues with expected results for extraction and Markdown export.
+The next [conversion acceptance checks](docs/wayfinder/decisions/05-checks.md) discussion will cover expected results for generated PDFs.
