@@ -53,6 +53,6 @@
 
 Planning. Implementation has not started.
 
-### Next discussion
+### Current discussion
 
-The [first-version iteration sequence](docs/wayfinder/decisions/09-iterations.md) will define small development steps and acceptance checks.
+The [proposed first-version sequence](ROADMAP.md#proposed-sequence) contains 11 iteration plans. The sequence awaits approval.
