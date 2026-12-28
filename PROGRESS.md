@@ -40,6 +40,7 @@
 - Approved [separate checks for seven scan conditions](docs/wayfinder/decisions/05-checks.md#scan-quality--28122026). Error limits remain open.
 - Approved [six performance and resource measurements](docs/wayfinder/decisions/05-checks.md#performance-measurements--28122026) for comparing conversion engines.
 - Approved [separate cold and warm start measurements](docs/wayfinder/decisions/05-checks.md#conversion-timing--28122026).
+- Approved [five runs per performance test](docs/wayfinder/decisions/05-checks.md#resolution--28122026) and completed the acceptance check plan.
 
 ### Current phase
 
@@ -47,4 +48,4 @@ Planning. Implementation has not started.
 
 ### Next discussion
 
-The next [conversion acceptance checks](docs/wayfinder/decisions/05-checks.md) discussion will cover how to summarize repeated measurements.
+[Conversion engine selection](docs/wayfinder/decisions/06-engine.md) is next. Review compatibility, licenses, resource requirements, and available sample results before selecting an engine.

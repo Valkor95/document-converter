@@ -2,7 +2,8 @@
 parent: converter
 created: "27.12.2026"
 labels: ["wayfinder:grilling"]
-status: open
+status: closed
+closed: "28.12.2026"
 assignee: Valkor95
 ---
 # Conversion acceptance checks
@@ -139,6 +140,19 @@ Record cold and warm start times separately for the same document and hardware.
 
 The cold start includes application startup and model loading.
 The warm start measures conversion time when the application can reuse the loaded models.
+
+## Resolution — 28.12.2026
+
+The developer approved the acceptance check plan and the following procedure for repeated measurements.
+
+1. Use the same test conditions for each engine.
+2. Run each performance test five times. For timing tests, run five cold starts and five warm starts separately.
+3. Record all five results for each set.
+4. Record the minimum, median, and maximum for each set.
+5. Use the median to compare engines.
+
+The median limits the effect of unusually high or low measurements.
+The plan defines how to evaluate engines. Actual results and OCR acceptance limits still depend on representative samples.
 
 ## Blocked by
 
