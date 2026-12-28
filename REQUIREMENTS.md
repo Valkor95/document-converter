@@ -15,6 +15,7 @@
 - If the output file does not exist, create it.
 - If the output file exists, replace it only when the user specifies `--overwrite`. Otherwise, leave the file unchanged, stop, and display an error.
 - Support all [PDF input types](docs/wayfinder/decisions/01-input.md). Use optical character recognition (OCR) for text on image-only pages.
+- Support OCR for English, Ukrainian, and Russian, including documents that combine these languages.
 - Run conversion locally on Windows, Linux, and macOS.
 - Permit dependency and model downloads during initial setup.
 - After setup, all application functions must work offline, including OCR.
@@ -95,6 +96,8 @@ Support only releases that receive security updates. Limit Linux support to Ubun
 Exclude 32-bit systems. Confirm exact operating system versions after checking dependency compatibility.
 
 ## Extensions and distribution
+
+- Allow additional OCR language models in future versions. Keep language selection independent of the conversion core when possible.
 
 - Use PySide6 for the later desktop interface. Connect it to the same conversion core.
 - Permit new conversion formats without a rewrite of either interface.

@@ -81,6 +81,12 @@ Compare the recognized text with the reference text for each scan.
 
 Set acceptance limits for both rates after evaluating representative scanned documents.
 
+## OCR languages — 28.12.2026
+
+The developer approved [multilingual OCR](../../../REQUIREMENTS.md#first-version).
+Include a scan for each supported language and a scan that combines supported languages in one document.
+Compare each result with its reference text. Record both error rates for each sample so that differences between languages remain visible.
+
 ## Blocked by
 
 - [Markdown fidelity](04-quality.md)
