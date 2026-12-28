@@ -128,6 +128,18 @@ Record performance and resource use separately from conversion quality.
 | Model storage requirements | MB or GB |
 | Output file size | KB or MB |
 
+## Conversion timing — 28.12.2026
+
+Record cold and warm start times separately for the same document and hardware.
+
+| Measurement | Start | End |
+| --- | --- | --- |
+| Cold start | Start the application before it loads the models. | The first conversion finishes. |
+| Warm start | Start another conversion in the same process with the models already in memory. | That conversion finishes. |
+
+The cold start includes application startup and model loading.
+The warm start measures conversion time when the application can reuse the loaded models.
+
 ## Blocked by
 
 - [Markdown fidelity](04-quality.md)
