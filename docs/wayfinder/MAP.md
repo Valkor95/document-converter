@@ -36,6 +36,7 @@ Close the record and add a named link with a short summary below.
 
 - 28.12.2026 — [Conversion engine selection](decisions/06-engine.md) identifies Docling as the primary candidate. Final approval requires evaluation.
 - 28.12.2026 — [Conversion core contract](decisions/07-core.md) defines the shared service, adapter, and structures for requests, results, and errors.
+- 28.12.2026 — [Project tools and automation](decisions/08-tools.md) records the initial tool selection and GitHub Actions plan.
 
 ## Not yet specified
 

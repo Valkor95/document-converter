@@ -46,11 +46,12 @@
 - Selected [Docling for evaluation](docs/wayfinder/decisions/06-engine.md#resolution--28122026). Final approval remains pending.
 - Approved the [shared conversion service, Docling adapter, and initial document model](docs/wayfinder/decisions/07-core.md#conversion-core-architecture--28122026).
 - Approved the [conversion service contract](ARCHITECTURE.md#conversion-service-contract) for both interfaces.
+- Approved the [initial development tools and automation plan](docs/wayfinder/decisions/08-tools.md#resolution--28122026). We can revise these choices as needed.
 
 ### Current phase
 
 Planning. Implementation has not started.
 
-### Current discussion
+### Next discussion
 
-[Project tools and automation](docs/wayfinder/decisions/08-tools.md) contains the proposed development tools and platform checks. Selection remains open.
+Review [Python and operating system versions](docs/wayfinder/decisions/10-versions.md) for compatibility with the selected tools and conversion dependencies.
