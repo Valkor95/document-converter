@@ -32,6 +32,7 @@
 - Approved [source code formatting](REQUIREMENTS.md#markdown-fidelity) and closed [Markdown fidelity](docs/wayfinder/decisions/04-quality.md).
 - Approved [test document selection and redistribution rules](docs/wayfinder/decisions/05-checks.md#test-documents--28122026).
 - Approved [separate checks for extraction, Markdown export, and complete conversion](docs/wayfinder/decisions/05-checks.md#conversion-verification--28122026).
+- Approved [reference Markdown files](docs/wayfinder/decisions/05-checks.md#reference-markdown-files--28122026) for generated test PDFs.
 
 ### Current phase
 
@@ -39,4 +40,4 @@ Planning. Implementation has not started.
 
 ### Next discussion
 
-The next [conversion acceptance checks](docs/wayfinder/decisions/05-checks.md) discussion will cover expected results for generated PDFs.
+The next [conversion acceptance checks](docs/wayfinder/decisions/05-checks.md) discussion will cover how to compare Markdown output with reference files.

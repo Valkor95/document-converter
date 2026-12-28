@@ -44,6 +44,15 @@ The developer approved three checks to help identify the cause of conversion err
 For example, a missing heading in the extracted content indicates an extraction error.
 If the exporter receives a level-two heading but produces an ordinary paragraph, the error occurs during export.
 
+## Reference Markdown files — 28.12.2026
+
+The developer approved a reference Markdown file for each generated test PDF.
+Store each pair in a separate directory under `tests/fixtures/`.
+Name the generated PDF `input.pdf` and the reference Markdown file `expected.md`.
+For example, the heading test uses `tests/fixtures/headings/input.pdf` and `tests/fixtures/headings/expected.md`.
+
+Compare the conversion result with the reference file to detect errors after changes to the application or its dependencies.
+
 ## Blocked by
 
 - [Markdown fidelity](04-quality.md)
