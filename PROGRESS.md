@@ -33,6 +33,7 @@
 - Approved [test document selection and redistribution rules](docs/wayfinder/decisions/05-checks.md#test-documents--28122026).
 - Approved [separate checks for extraction, Markdown export, and complete conversion](docs/wayfinder/decisions/05-checks.md#conversion-verification--28122026).
 - Approved [reference Markdown files](docs/wayfinder/decisions/05-checks.md#reference-markdown-files--28122026) for generated test PDFs.
+- Approved [Markdown comparison rules](docs/wayfinder/decisions/05-checks.md#markdown-comparison--28122026) that permit equivalent formatting.
 
 ### Current phase
 
@@ -40,4 +41,4 @@ Planning. Implementation has not started.
 
 ### Next discussion
 
-The next [conversion acceptance checks](docs/wayfinder/decisions/05-checks.md) discussion will cover how to compare Markdown output with reference files.
+The next [conversion acceptance checks](docs/wayfinder/decisions/05-checks.md) discussion will cover text recognition accuracy for scanned documents.
