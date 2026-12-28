@@ -30,6 +30,7 @@
 - Approved [hyperlink handling](docs/wayfinder/decisions/04-quality.md#hyperlinks--28122026) for external and internal links.
 - Approved [local image extraction](docs/wayfinder/decisions/04-quality.md#image-extraction--28122026) with relative paths and alternative text.
 - Approved [source code formatting](REQUIREMENTS.md#markdown-fidelity) and closed [Markdown fidelity](docs/wayfinder/decisions/04-quality.md).
+- Approved [test document selection and redistribution rules](docs/wayfinder/decisions/05-checks.md#test-documents--28122026).
 
 ### Current phase
 
@@ -37,4 +38,4 @@ Planning. Implementation has not started.
 
 ### Next discussion
 
-[Conversion acceptance checks](docs/wayfinder/decisions/05-checks.md) will define representative PDFs and expected results.
+[Conversion acceptance checks](docs/wayfinder/decisions/05-checks.md) continues with expected results for extraction and Markdown export.
