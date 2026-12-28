@@ -46,6 +46,6 @@
 
 Planning. Implementation has not started.
 
-### Next discussion
+### Current discussion
 
-[Conversion engine selection](docs/wayfinder/decisions/06-engine.md) is next. Review compatibility, licenses, resource requirements, and available sample results before selecting an engine.
+[Conversion engine selection](docs/wayfinder/decisions/06-engine.md) remains open. The next decision concerns licensing for distribution.
