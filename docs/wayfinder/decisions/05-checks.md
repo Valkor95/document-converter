@@ -33,6 +33,17 @@ Include a test document in the public repository only if its license permits red
 | Mixed document | Pages with selectable text and scanned pages |
 | Invalid document | Validation and error reporting |
 
+## Conversion verification — 28.12.2026
+
+The developer approved three checks to help identify the cause of conversion errors.
+
+1. **Extraction** — Compare the extracted text, structure, reading order, tables, and images with the expected content of the source PDF.
+2. **Markdown export** — Use known input to verify the Markdown and image references independently of PDF extraction.
+3. **Complete conversion** — Convert the source PDF and compare the resulting Markdown and image files with the expected output.
+
+For example, a missing heading in the extracted content indicates an extraction error.
+If the exporter receives a level-two heading but produces an ordinary paragraph, the error occurs during export.
+
 ## Blocked by
 
 - [Markdown fidelity](04-quality.md)
