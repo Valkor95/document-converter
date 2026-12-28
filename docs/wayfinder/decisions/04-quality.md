@@ -2,7 +2,8 @@
 parent: converter
 created: "27.12.2026"
 labels: ["wayfinder:grilling"]
-status: open
+status: closed
+closed: "28.12.2026"
 assignee: Valkor95
 ---
 # Markdown fidelity
@@ -71,6 +72,17 @@ Select `exports/` as the output directory for `manual.pdf`.
 Expect `![System architecture](manual_assets/image_001.png)` between the paragraphs in `exports/manual.md` for a PNG diagram.
 Move the Markdown file and its image directory together. Check that the diagram still appears.
 For a text-only PDF, check that the converter creates no image directory.
+
+## Resolution — 28.12.2026
+
+The developer approved the [source code formatting rules](../../../REQUIREMENTS.md#markdown-fidelity).
+Indentation can affect the meaning of code. An incorrect language identifier can mislead readers.
+
+For the acceptance check, use inline code, an indented Python example, and a block with an unknown language.
+Check the backticks, block fences, and whitespace. Only the Python block should have a language identifier.
+Verify that conversion does not execute either example or the inline code.
+
+This completes the Markdown fidelity decisions. The [conversion acceptance checks](05-checks.md) will define the sample files and expected results.
 
 ## Blocked by
 

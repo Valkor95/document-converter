@@ -29,6 +29,7 @@
 - Approved [Markdown for simple tables and embedded HTML for complex tables](docs/wayfinder/decisions/04-quality.md#tables--28122026).
 - Approved [hyperlink handling](docs/wayfinder/decisions/04-quality.md#hyperlinks--28122026) for external and internal links.
 - Approved [local image extraction](docs/wayfinder/decisions/04-quality.md#image-extraction--28122026) with relative paths and alternative text.
+- Approved [source code formatting](REQUIREMENTS.md#markdown-fidelity) and closed [Markdown fidelity](docs/wayfinder/decisions/04-quality.md).
 
 ### Current phase
 
@@ -36,4 +37,4 @@ Planning. Implementation has not started.
 
 ### Next discussion
 
-[Markdown fidelity](docs/wayfinder/decisions/04-quality.md) continues with inline code and code blocks.
+[Conversion acceptance checks](docs/wayfinder/decisions/05-checks.md) will define representative PDFs and expected results.

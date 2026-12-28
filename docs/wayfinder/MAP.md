@@ -31,6 +31,8 @@ Close the record and add a named link with a short summary below.
 - 28.12.2026 — [Runtime and offline operation](decisions/02-runtime.md) defines offline, hardware, platform, and Python version requirements.
 - 28.12.2026 — [File handling and errors](decisions/03-files.md) defines validation, output paths, overwrite protection, and command-line error reporting.
 
+- 28.12.2026 — [Markdown fidelity](decisions/04-quality.md) defines how to preserve document structure, tables, links, images, and code.
+
 ## Not yet specified
 
 - Platform-specific constraints that emerge from the selected conversion engine.
