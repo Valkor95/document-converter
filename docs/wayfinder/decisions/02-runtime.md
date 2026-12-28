@@ -34,13 +34,13 @@ Include scanned documents in the sample.
 ## Platform support — 28.12.2026
 
 The developer approved the [first-version platforms](../../../REQUIREMENTS.md#first-version-platforms).
-The five required configurations cover both Mac processor families and limit the initial build and test workload.
+The original plan included both Mac processor families. The [platform review](06-engine.md#platform-review--28122026) led to the decision to defer Intel Mac support.
 Check Python and compiled dependencies on each configuration before specifying exact operating system versions.
 If a required configuration fails a compatibility check, discuss alternatives before changing the support policy.
 
 ## Resolution — 28.12.2026
 
 The developer approved the [Python version policy](../../../REQUIREMENTS.md#first-version).
-One compatible stable release keeps the runtime consistent across all five configurations.
+One compatible stable release keeps the runtime consistent across all required configurations.
 An incompatible dependency can exclude a newer Python release.
 The [Python and operating system versions](10-versions.md) decision requires a compatibility review.

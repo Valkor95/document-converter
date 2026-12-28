@@ -94,7 +94,7 @@ Support only releases that receive security updates. Limit Linux support to Ubun
 | Ubuntu LTS | Required | Deferred |
 | Fedora | Required | Deferred |
 | Windows | Required | Deferred |
-| macOS | Required (Intel) | Required (Apple Silicon) |
+| macOS | Deferred (Intel) | Required (Apple Silicon) |
 
 Exclude 32-bit systems. Confirm exact operating system versions after checking dependency compatibility.
 

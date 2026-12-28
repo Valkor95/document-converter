@@ -9,7 +9,7 @@ assignee: null
 
 ## Question
 
-Which Python release and operating system versions meet the approved policy across all five configurations, given documented support for the selected dependencies?
+Which Python and operating system versions support the selected dependencies on all [required platforms](../../../REQUIREMENTS.md#first-version-platforms)?
 
 ## Blocked by
 
