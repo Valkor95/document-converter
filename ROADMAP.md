@@ -2,17 +2,16 @@
 
 ## Planning
 
-Use the [Wayfinder map](docs/wayfinder/MAP.md) to settle requirements, architecture, and acceptance criteria.
-Plan the complete architecture. Prepare detailed iterations only for the first version.
+The [Wayfinder map](docs/wayfinder/MAP.md) records the planning decisions. Detailed iteration plans cover the first version only.
 
 ## First version
 
 Deliver the [local PDF-to-Markdown command-line converter](REQUIREMENTS.md#first-version).
 Start tests with the first observable behavior. Include each target platform in automated checks.
 
-### Proposed sequence
+### Approved sequence
 
-The [iteration decision](docs/wayfinder/decisions/09-iterations.md) remains open. Each plan lists its prerequisites, changes, checks, and completion criteria.
+The developer [approved the sequence](docs/wayfinder/decisions/09-iterations.md) on 28.12.2026. Each plan lists its prerequisites, changes, checks, and completion criteria.
 
 | Iteration | Plan | Objective |
 | --- | --- | --- |

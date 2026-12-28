@@ -2,7 +2,8 @@
 parent: converter
 created: "27.12.2026"
 labels: ["wayfinder:grilling"]
-status: open
+status: closed
+closed: "28.12.2026"
 assignee: Valkor95
 ---
 # First-version iteration sequence
@@ -11,15 +12,15 @@ assignee: Valkor95
 
 Which sequence of small changes gives each iteration an observable result and clear acceptance checks?
 
-## Proposed sequence — 28.12.2026
+## Resolution — 28.12.2026
 
-The [roadmap](../../ROADMAP.md#proposed-sequence) puts file handling before the first engine dependency.
+The developer approved all 11 iterations in the [roadmap](../../ROADMAP.md#approved-sequence).
+The sequence puts file handling before the first engine dependency.
 This lets us test path behavior independently and identify offline setup problems before adding complex document features.
 The first command-line conversion provides a working example for automated checks.
 Later iterations use it to distinguish extraction errors from export errors.
 
 Docling remains a candidate. If the initial offline checks fail, revisit [engine selection](06-engine.md) before continuing.
-The developer must approve the sequence before implementation starts.
 
 ## Blocked by
 
