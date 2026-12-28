@@ -32,6 +32,7 @@ Close the record and add a named link with a short summary below.
 - 28.12.2026 — [File handling and errors](decisions/03-files.md) defines validation, output paths, overwrite protection, and command-line error reporting.
 
 - 28.12.2026 — [Markdown fidelity](decisions/04-quality.md) defines how to preserve document structure, tables, links, images, and code.
+- 28.12.2026 — [Conversion acceptance checks](decisions/05-checks.md) defines the test documents, expected results, and performance comparison method.
 
 ## Not yet specified
 
