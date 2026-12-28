@@ -52,6 +52,6 @@
 
 Planning. Implementation has not started.
 
-### Next discussion
+### Current discussion
 
-Review [Python and operating system versions](docs/wayfinder/decisions/10-versions.md) for compatibility with the selected tools and conversion dependencies.
+[Python and operating system versions](docs/wayfinder/decisions/10-versions.md) proposes CPython 3.14.11 and four initial test systems. Approval remains open.
