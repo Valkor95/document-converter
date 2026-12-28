@@ -47,6 +47,7 @@
 - Approved the [shared conversion service, Docling adapter, and initial document model](docs/wayfinder/decisions/07-core.md#conversion-core-architecture--28122026).
 - Approved the [conversion service contract](ARCHITECTURE.md#conversion-service-contract) for both interfaces.
 - Approved the [initial development tools and automation plan](docs/wayfinder/decisions/08-tools.md#resolution--28122026). We can revise these choices as needed.
+- Approved [CPython 3.14.11 and four initial test systems](docs/wayfinder/decisions/10-versions.md). Compatibility checks remain pending.
 
 ### Current phase
 
@@ -54,4 +55,4 @@ Planning. Implementation has not started.
 
 ### Next discussion
 
-Review [Python and operating system versions](docs/wayfinder/decisions/10-versions.md) for compatibility with the selected tools and conversion dependencies.
+The [first-version iteration sequence](docs/wayfinder/decisions/09-iterations.md) will define small development steps and acceptance checks.

@@ -96,7 +96,7 @@ Support only releases that receive security updates. Limit Linux support to Ubun
 | Windows | Required | Deferred |
 | macOS | Deferred (Intel) | Required (Apple Silicon) |
 
-Exclude 32-bit systems. Confirm exact operating system versions after checking dependency compatibility.
+Exclude 32-bit systems. Use the [approved Python and operating system versions](docs/wayfinder/decisions/10-versions.md) for initial development and compatibility checks.
 
 ## Extensions and distribution
 
