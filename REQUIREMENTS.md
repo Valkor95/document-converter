@@ -61,6 +61,11 @@ Create the directory only when saving images. Use consistent file names, such as
 Use paths relative to the Markdown file. Keep images in the original reading order.
 Use available image descriptions as alternative text. Preserve the original image quality when possible.
 
+Use backticks for inline code and fenced Markdown blocks for multiline code.
+Keep the original indentation, whitespace, and line breaks.
+Include the programming language identifier when the converter can identify the language with confidence. Otherwise, omit it.
+Never execute extracted code.
+
 ## Command-line error reporting
 
 Send successful results to standard output (`stdout`). Send descriptive error messages to standard error (`stderr`).
