@@ -87,6 +87,17 @@ The developer approved [multilingual OCR](../../../REQUIREMENTS.md#first-version
 Include a scan for each supported language and a scan that combines supported languages in one document.
 Compare each result with its reference text. Record both error rates for each sample so that differences between languages remain visible.
 
+## Language detection — 28.12.2026
+
+The developer approved [offline language detection and manual selection](../../../REQUIREMENTS.md#first-version).
+Technical documents can contain English terms within Ukrainian or Russian explanations.
+
+1. Use a scanned page with English, Ukrainian, and Russian text.
+2. Disconnect from the network after setup.
+3. Convert the page with automatic language detection.
+4. Select all three languages manually and repeat the conversion.
+5. Compare both results with the same reference text. Check that each passage remains in its original language.
+
 ## Blocked by
 
 - [Markdown fidelity](04-quality.md)
