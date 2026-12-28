@@ -39,6 +39,7 @@
 - Approved [offline language detection and manual selection](docs/wayfinder/decisions/05-checks.md#language-detection--28122026) for multilingual pages.
 - Approved [separate checks for seven scan conditions](docs/wayfinder/decisions/05-checks.md#scan-quality--28122026). Error limits remain open.
 - Approved [six performance and resource measurements](docs/wayfinder/decisions/05-checks.md#performance-measurements--28122026) for comparing conversion engines.
+- Approved [separate cold and warm start measurements](docs/wayfinder/decisions/05-checks.md#conversion-timing--28122026).
 
 ### Current phase
 
@@ -46,4 +47,4 @@ Planning. Implementation has not started.
 
 ### Next discussion
 
-The next [conversion acceptance checks](docs/wayfinder/decisions/05-checks.md) discussion will cover how to account for model loading time.
+The next [conversion acceptance checks](docs/wayfinder/decisions/05-checks.md) discussion will cover how to summarize repeated measurements.
