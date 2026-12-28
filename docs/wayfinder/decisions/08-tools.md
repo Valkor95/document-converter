@@ -2,7 +2,8 @@
 parent: converter
 created: "27.12.2026"
 labels: ["wayfinder:grilling"]
-status: open
+status: closed
+closed: "28.12.2026"
 assignee: Valkor95
 ---
 # Project tools and automation
@@ -11,7 +12,7 @@ assignee: Valkor95
 
 Which environment, command-line, test, and quality tools meet the platform and GitHub Actions requirements after compatibility and license review?
 
-## Proposed automation — 28.12.2026
+## Automation — 28.12.2026
 
 Use [GitHub Actions runners](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) for Ubuntu LTS and Windows on x86-64 and macOS on Apple Silicon.
 Run Fedora tests in a [container on a Linux runner](https://docs.github.com/en/actions/how-tos/write-workflows/choose-where-workflows-run/run-jobs-in-a-container).
@@ -19,6 +20,7 @@ This checks Fedora libraries and tools. The container shares the host kernel, so
 
 [uv supports the target architectures](https://docs.astral.sh/uv/reference/policies/platforms/).
 Keep project settings in `pyproject.toml` and commit the [cross-platform lock file](https://docs.astral.sh/uv/concepts/projects/layout/) `uv.lock`.
+Record the selected Python version in `.python-version`. Keep the local virtual environment in `.venv/`.
 Use the [MIT-licensed setup-uv action](https://github.com/astral-sh/setup-uv/blob/main/LICENSE) and [uv sync --locked](https://docs.astral.sh/uv/guides/integration/github/) to reproduce the project environment.
 
 Run tests on all four configurations. Check formatting, lint rules, and types on pull requests.
@@ -27,7 +29,7 @@ Defer platform installers until the application is stable.
 
 Exact versions and compatibility with the conversion dependencies remain open for [Python and operating system versions](10-versions.md).
 
-## Proposed tools — 28.12.2026
+## Development tools — 28.12.2026
 
 | Tool | Role and reason | License | Compatibility |
 | --- | --- | --- | --- |
@@ -42,6 +44,13 @@ For one conversion command, `argparse` meets the [requirements for invalid argum
 
 Package availability covers [Ubuntu LTS, Fedora, and Windows on x86-64 and macOS on Apple Silicon](../../../REQUIREMENTS.md#first-version-platforms).
 Compatibility with specific Python releases, operating system releases, and dependencies remains open for the [version review](10-versions.md).
+
+## Resolution — 28.12.2026
+
+The developer approved the tools and GitHub Actions plan for initial development.
+The shared configuration lets developers and automated checks use the same dependency versions.
+Reconsider individual tools or automation steps when project needs change or compatibility problems arise.
+The [version review](10-versions.md) remains open.
 
 ## Blocked by
 
