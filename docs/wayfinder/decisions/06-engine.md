@@ -15,10 +15,11 @@ Which engine should we approve after reviewing sample results, official document
 
 The [Docling installation guide](https://docling-project.github.io/docling/getting_started/installation/) lists Linux, Windows, and macOS.
 Its Intel Mac instructions specify PyTorch 2.2.2 and Python 3.12 or earlier.
-Under our [shared Python policy](../../../REQUIREMENTS.md#first-version), that constraint affects all five configurations.
+Under our [shared Python policy](../../../REQUIREMENTS.md#first-version), including Intel Macs would apply that restriction to every platform.
 The [PyTorch security advisory](https://github.com/pytorch/pytorch/security/advisories/GHSA-53q9-r3pm-6pq6) includes 2.2.2 in the affected versions for a model loading vulnerability.
 The advisory alone does not establish whether Docling uses the affected operation.
-Identify a supported Intel Mac configuration before approving Docling.
+The developer deferred Intel Mac support until a suitable dependency configuration is available.
+The first release still requires Apple Silicon support.
 
 [PyMuPDF lists binary packages](https://pymupdf.readthedocs.io/en/latest/installation.html) for Windows and Linux x86-64 and both Mac architectures.
 [PyMuPDF now includes layout analysis and PyMuPDF4LLM](https://pymupdf.readthedocs.io/en/latest/changes.html).
@@ -31,7 +32,7 @@ This preference does not exclude other licenses or determine the license for the
 
 ## Selection status
 
-Evaluate Docling first. Check Intel Mac compatibility and review the redistribution terms for each required model.
+Evaluate Docling first on the [four required configurations](../../../REQUIREMENTS.md#first-version-platforms). Review the redistribution terms for each required model.
 Keep PyMuPDF as an alternative. Neither engine has approval.
 
 No project results are available for the [acceptance checks](05-checks.md).
