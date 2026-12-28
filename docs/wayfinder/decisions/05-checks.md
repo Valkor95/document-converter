@@ -53,6 +53,22 @@ For example, the heading test uses `tests/fixtures/headings/input.pdf` and `test
 
 Compare the conversion result with the reference file to detect errors after changes to the application or its dependencies.
 
+## Markdown comparison — 28.12.2026
+
+Compare the structure and content of the output with `expected.md`.
+Accept formatting differences only when they preserve both structure and content.
+For example, indentation inside a code block can change the meaning of the code.
+
+| Difference from the reference file | Result |
+| --- | --- |
+| Equivalent bullet markers (`-` or `*`) | Pass |
+| Windows or Linux line endings | Pass |
+| Missing paragraph | Fail |
+| Incorrect heading level | Fail |
+| Incorrect table contents | Fail |
+| Changed code indentation | Fail |
+| Missing image reference | Fail |
+
 ## Blocked by
 
 - [Markdown fidelity](04-quality.md)
