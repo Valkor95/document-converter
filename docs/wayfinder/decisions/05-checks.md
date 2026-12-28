@@ -69,6 +69,18 @@ For example, indentation inside a code block can change the meaning of the code.
 | Changed code indentation | Fail |
 | Missing image reference | Fail |
 
+## OCR accuracy — 28.12.2026
+
+Measure optical character recognition (OCR) accuracy separately from Markdown structure.
+Compare the recognized text with the reference text for each scan.
+
+| Measurement | Calculation |
+| --- | --- |
+| Character error rate (CER) | Minimum number of character substitutions, deletions, and insertions divided by the reference character count |
+| Word error rate (WER) | Minimum number of word substitutions, deletions, and insertions divided by the reference word count |
+
+Set acceptance limits for both rates after evaluating representative scanned documents.
+
 ## Blocked by
 
 - [Markdown fidelity](04-quality.md)

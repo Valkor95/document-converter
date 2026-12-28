@@ -34,6 +34,7 @@
 - Approved [separate checks for extraction, Markdown export, and complete conversion](docs/wayfinder/decisions/05-checks.md#conversion-verification--28122026).
 - Approved [reference Markdown files](docs/wayfinder/decisions/05-checks.md#reference-markdown-files--28122026) for generated test PDFs.
 - Approved [Markdown comparison rules](docs/wayfinder/decisions/05-checks.md#markdown-comparison--28122026) that permit equivalent formatting.
+- Approved [character and word error rates](docs/wayfinder/decisions/05-checks.md#ocr-accuracy--28122026) for scanned documents. Acceptance limits remain open.
 
 ### Current phase
 
@@ -41,4 +42,4 @@ Planning. Implementation has not started.
 
 ### Next discussion
 
-The next [conversion acceptance checks](docs/wayfinder/decisions/05-checks.md) discussion will cover text recognition accuracy for scanned documents.
+The next [conversion acceptance checks](docs/wayfinder/decisions/05-checks.md) discussion will cover the languages in the scan samples.
