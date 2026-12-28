@@ -98,6 +98,22 @@ Technical documents can contain English terms within Ukrainian or Russian explan
 4. Select all three languages manually and repeat the conversion.
 5. Compare both results with the same reference text. Check that each passage remains in its original language.
 
+## Scan quality — 28.12.2026
+
+Evaluate each scan condition separately. Record the [OCR error rates](#ocr-accuracy--28122026) for each condition so that the results show where recognition accuracy decreases.
+
+| Scan condition | What to check |
+| --- | --- |
+| High resolution | Establish a baseline for recognition accuracy. |
+| Low resolution | Check which characters and words the converter recognizes. |
+| Rotated pages | Check page orientation. |
+| Skewed pages | Check text alignment. |
+| Background noise | Measure recognition accuracy in the presence of noise. |
+| Uneven lighting | Check text visibility in bright and dark areas. |
+| Faded text | Identify where the converter can no longer recognize text. |
+
+Set acceptable error rates after collecting and evaluating representative samples.
+
 ## Blocked by
 
 - [Markdown fidelity](04-quality.md)

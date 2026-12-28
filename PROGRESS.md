@@ -37,6 +37,7 @@
 - Approved [character and word error rates](docs/wayfinder/decisions/05-checks.md#ocr-accuracy--28122026) for scanned documents. Acceptance limits remain open.
 - Approved [OCR for English, Ukrainian, and Russian](docs/wayfinder/decisions/05-checks.md#ocr-languages--28122026), including multilingual documents.
 - Approved [offline language detection and manual selection](docs/wayfinder/decisions/05-checks.md#language-detection--28122026) for multilingual pages.
+- Approved [separate checks for seven scan conditions](docs/wayfinder/decisions/05-checks.md#scan-quality--28122026). Error limits remain open.
 
 ### Current phase
 
@@ -44,4 +45,4 @@ Planning. Implementation has not started.
 
 ### Next discussion
 
-The next [conversion acceptance checks](docs/wayfinder/decisions/05-checks.md) discussion will cover scan quality.
+The next [conversion acceptance checks](docs/wayfinder/decisions/05-checks.md) discussion will cover how to compare results across scan conditions.
