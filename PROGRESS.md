@@ -43,11 +43,12 @@
 - Approved [five runs per performance test](docs/wayfinder/decisions/05-checks.md#resolution--28122026) and completed the acceptance check plan.
 - Confirmed a [preference for permissive dependency licenses](docs/wayfinder/decisions/06-engine.md#dependency-licenses--28122026).
 - Deferred [Intel Mac support](docs/wayfinder/decisions/06-engine.md#platform-review--28122026). Apple Silicon remains a first-release requirement.
+- Selected [Docling for evaluation](docs/wayfinder/decisions/06-engine.md#resolution--28122026). Final approval remains pending.
 
 ### Current phase
 
 Planning. Implementation has not started.
 
-### Current discussion
+### Next discussion
 
-[Conversion engine selection](docs/wayfinder/decisions/06-engine.md) remains open. Evaluate Docling on the four required configurations and review model redistribution terms.
+The [conversion core contract](docs/wayfinder/decisions/07-core.md) will define inputs, outputs, and errors for both interfaces.
