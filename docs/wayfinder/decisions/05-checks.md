@@ -114,6 +114,20 @@ Evaluate each scan condition separately. Record the [OCR error rates](#ocr-accur
 
 Set acceptable error rates after collecting and evaluating representative samples.
 
+## Performance measurements — 28.12.2026
+
+Use the same hardware and test documents for each conversion engine.
+Record performance and resource use separately from conversion quality.
+
+| Measurement | Unit |
+| --- | --- |
+| Conversion time | Seconds |
+| Processing speed | Pages per minute |
+| Peak memory use | MB |
+| CPU use | % |
+| Model storage requirements | MB or GB |
+| Output file size | KB or MB |
+
 ## Blocked by
 
 - [Markdown fidelity](04-quality.md)
