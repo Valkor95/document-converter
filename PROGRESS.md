@@ -51,6 +51,6 @@
 
 Planning. Implementation has not started.
 
-### Next discussion
+### Current discussion
 
-[Project tools and automation](docs/wayfinder/decisions/08-tools.md) is next. Review tool compatibility and licenses before selection.
+[Project tools and automation](docs/wayfinder/decisions/08-tools.md) contains the proposed development tools and platform checks. Selection remains open.
