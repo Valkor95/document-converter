@@ -45,6 +45,7 @@
 - Deferred [Intel Mac support](docs/wayfinder/decisions/06-engine.md#platform-review--28122026). Apple Silicon remains a first-release requirement.
 - Selected [Docling for evaluation](docs/wayfinder/decisions/06-engine.md#resolution--28122026). Final approval remains pending.
 - Approved the [shared conversion service, Docling adapter, and initial document model](docs/wayfinder/decisions/07-core.md#conversion-core-architecture--28122026).
+- Approved the [conversion service contract](ARCHITECTURE.md#conversion-service-contract) for both interfaces.
 
 ### Current phase
 
@@ -52,4 +53,4 @@ Planning. Implementation has not started.
 
 ### Next discussion
 
-The [conversion core contract](docs/wayfinder/decisions/07-core.md) will define inputs, outputs, and errors for both interfaces.
+[Project tools and automation](docs/wayfinder/decisions/08-tools.md) is next. Review tool compatibility and licenses before selection.
