@@ -48,11 +48,12 @@
 - Approved the [conversion service contract](ARCHITECTURE.md#conversion-service-contract) for both interfaces.
 - Approved the [initial development tools and automation plan](docs/wayfinder/decisions/08-tools.md#resolution--28122026). We can revise these choices as needed.
 - Approved [CPython 3.14.11 and four initial test systems](docs/wayfinder/decisions/10-versions.md). Compatibility checks remain pending.
+- Approved the [11 first-version iterations](ROADMAP.md#approved-sequence) and completed all ten [Wayfinder decisions](docs/wayfinder/MAP.md).
 
 ### Current phase
 
-Planning. Implementation has not started.
+Planning is complete. Implementation has not started.
 
-### Next discussion
+### Next step
 
-The [first-version iteration sequence](docs/wayfinder/decisions/09-iterations.md) will define small development steps and acceptance checks.
+Start [Iteration 1 — Project setup](docs/iterations/001-setup.md) when the developer requests implementation.

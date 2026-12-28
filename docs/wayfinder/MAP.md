@@ -2,7 +2,8 @@
 id: converter
 labels: ["wayfinder:map"]
 created: "27.12.2026"
-status: open
+status: closed
+closed: "28.12.2026"
 ---
 # Local Document Converter planning
 
@@ -38,12 +39,11 @@ Close the record and add a named link with a short summary below.
 - 28.12.2026 — [Conversion core contract](decisions/07-core.md) defines the shared service, adapter, and structures for requests, results, and errors.
 - 28.12.2026 — [Project tools and automation](decisions/08-tools.md) records the initial tool selection and GitHub Actions plan.
 - 28.12.2026 — [Python and operating system versions](decisions/10-versions.md) sets CPython 3.14.11 and four initial test systems.
+- 28.12.2026 — [First-version iteration sequence](decisions/09-iterations.md) records approval of 11 iterations from project setup through evaluation.
 
 ## Not yet specified
 
-- Platform-specific constraints that emerge from the selected conversion engine.
-- Additional acceptance checks for document features found in representative files.
-- Detailed changes and dependencies within each first-version iteration.
+No planning decisions remain open. The [first-version roadmap](../../ROADMAP.md#approved-sequence) includes platform checks, sample evaluation, and final engine review.
 
 ## Out of scope
 
