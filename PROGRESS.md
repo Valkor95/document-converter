@@ -44,6 +44,7 @@
 - Confirmed a [preference for permissive dependency licenses](docs/wayfinder/decisions/06-engine.md#dependency-licenses--28122026).
 - Deferred [Intel Mac support](docs/wayfinder/decisions/06-engine.md#platform-review--28122026). Apple Silicon remains a first-release requirement.
 - Selected [Docling for evaluation](docs/wayfinder/decisions/06-engine.md#resolution--28122026). Final approval remains pending.
+- Approved the [shared conversion service, Docling adapter, and initial document model](docs/wayfinder/decisions/07-core.md#conversion-core-architecture--28122026).
 
 ### Current phase
 
