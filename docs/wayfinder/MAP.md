@@ -35,6 +35,7 @@ Close the record and add a named link with a short summary below.
 - 28.12.2026 — [Conversion acceptance checks](decisions/05-checks.md) defines the test documents, expected results, and performance comparison method.
 
 - 28.12.2026 — [Conversion engine selection](decisions/06-engine.md) identifies Docling as the primary candidate. Final approval requires evaluation.
+- 28.12.2026 — [Conversion core contract](decisions/07-core.md) defines the shared service, adapter, and structures for requests, results, and errors.
 
 ## Not yet specified
 
