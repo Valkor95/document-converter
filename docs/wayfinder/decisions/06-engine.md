@@ -24,11 +24,15 @@ Identify a supported Intel Mac configuration before approving Docling.
 [PyMuPDF now includes layout analysis and PyMuPDF4LLM](https://pymupdf.readthedocs.io/en/latest/changes.html).
 Package availability does not confirm the complete OCR setup on Ubuntu LTS, Fedora, Windows, or either Mac architecture.
 
+## Dependency licenses — 28.12.2026
+
+The developer prefers permissive dependency licenses to keep distribution options open.
+This preference does not exclude other licenses or determine the license for the converter itself.
+
 ## Selection status
 
-Keep both candidates under review. First decide whether the project can accept the GNU Affero General Public License (AGPL) for distribution.
-If so, evaluate PyMuPDF first because its published packages cover the target architectures.
-If the project requires permissive dependencies, investigate the Intel Mac constraint and model licenses before considering Docling.
+Evaluate Docling first. Check Intel Mac compatibility and review the redistribution terms for each required model.
+Keep PyMuPDF as an alternative. Neither engine has approval.
 
 No project results are available for the [acceptance checks](05-checks.md).
 Check offline language detection on a mixed-language page, complex table output, and CPU-only operation on an 8 GB computer before approval.

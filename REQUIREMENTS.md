@@ -26,6 +26,7 @@
 - Target computers with at least 8 GB of system RAM.
 - Keep document content on the local computer. Do not require external API keys.
 - Maintain one Python codebase. Use platform-independent Python APIs when possible.
+- Prefer dependencies with [permissive licenses](docs/wayfinder/decisions/06-engine.md#dependency-licenses--28122026), such as MIT or Apache 2.0.
 - Use the same Python version on all required platforms. Select the latest stable release that all required dependencies support.
 - Verify compatibility with the conversion engine, OCR libraries, and PySide6 before selecting the release. Exclude prereleases and experimental builds.
 - Verify dependency compatibility on each required operating system and processor architecture combination.

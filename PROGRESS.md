@@ -41,6 +41,7 @@
 - Approved [six performance and resource measurements](docs/wayfinder/decisions/05-checks.md#performance-measurements--28122026) for comparing conversion engines.
 - Approved [separate cold and warm start measurements](docs/wayfinder/decisions/05-checks.md#conversion-timing--28122026).
 - Approved [five runs per performance test](docs/wayfinder/decisions/05-checks.md#resolution--28122026) and completed the acceptance check plan.
+- Confirmed a [preference for permissive dependency licenses](docs/wayfinder/decisions/06-engine.md#dependency-licenses--28122026).
 
 ### Current phase
 
@@ -48,4 +49,4 @@ Planning. Implementation has not started.
 
 ### Current discussion
 
-[Conversion engine selection](docs/wayfinder/decisions/06-engine.md) remains open. The next decision concerns licensing for distribution.
+[Conversion engine selection](docs/wayfinder/decisions/06-engine.md) remains open. Check Docling on Intel Macs and review model redistribution terms first.
