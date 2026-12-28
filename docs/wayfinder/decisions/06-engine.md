@@ -2,14 +2,15 @@
 parent: converter
 created: "27.12.2026"
 labels: ["wayfinder:grilling"]
-status: open
+status: closed
+closed: "28.12.2026"
 assignee: Valkor95
 ---
 # Conversion engine selection
 
 ## Question
 
-Which engine should we approve after reviewing sample results, official documentation, licenses, platform support, model downloads, and resource costs?
+Which engine should guide architecture planning, and what evidence must we collect before final approval?
 
 ## Platform review — 28.12.2026
 
@@ -30,13 +31,17 @@ Package availability does not confirm the complete OCR setup on Ubuntu LTS, Fedo
 The developer prefers permissive dependency licenses to keep distribution options open.
 This preference does not exclude other licenses or determine the license for the converter itself.
 
-## Selection status
+## Resolution — 28.12.2026
 
-Evaluate Docling first on the [four required configurations](../../../REQUIREMENTS.md#first-version-platforms). Review the redistribution terms for each required model.
-Keep PyMuPDF as an alternative. Neither engine has approval.
+The developer selected Docling as the primary candidate for content extraction and document structure recognition.
+Its MIT license and document structure features match the project preferences.
+Evaluate Tesseract for multilingual optical character recognition (OCR). Keep PyMuPDF as an alternative.
 
+This decision permits architecture planning. Final engine approval remains pending.
 No project results are available for the [acceptance checks](05-checks.md).
-Check offline language detection on a mixed-language page, complex table output, and CPU-only operation on an 8 GB computer before approval.
+Verify conversion accuracy, offline operation, and memory use on the [four required configurations](../../../REQUIREMENTS.md#first-version-platforms).
+Include mixed-language pages, complex tables, and CPU-only conversion on a computer with 8 GB of RAM.
+Review the redistribution terms for each required model.
 
 ## Engine comparison — 28.12.2026
 
