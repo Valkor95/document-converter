@@ -2,7 +2,32 @@
 
 Local Document Converter is a planned Python application for converting PDF files to Markdown on Windows, Linux, and macOS.
 
-**Project status** — Planning is complete. Implementation has not started. There is no executable or installation package yet.
+**Project status** — [Iteration 1](docs/iterations/001-setup.md) is complete. We verified the development setup on Ubuntu.
+The converter and installation packages are not yet available.
+
+## Development setup
+
+1. Install [uv](https://docs.astral.sh/uv/getting-started/installation/). We used uv 0.14.0 on Ubuntu.
+2. Open a terminal in the root directory of a fresh checkout.
+3. Create the virtual environment and install the development tools.
+
+   ```sh
+   uv sync --locked
+   ```
+
+   uv reads the Python version from `.python-version` and creates `.venv/`.
+   If `uv.lock` needs an update, the command stops without changing the file.
+
+4. Check the versions in the project environment. You can use `uv run` without activating the environment.
+
+   ```sh
+   uv run --locked python --version
+   uv run --locked pytest --version
+   uv run --locked ruff --version
+   uv run --locked mypy --version
+   ```
+
+5. Compare the results with the [versions verified in Iteration 1](PROGRESS.md#29122026).
 
 ## First release
 
@@ -10,7 +35,8 @@ The command-line interface will convert one local PDF file at a time.
 The [PDF input scope](docs/wayfinder/decisions/01-input.md) includes text, scanned pages, and documents that combine both.
 Examples include technical manuals with code, reports with tables and images, and scientific papers with multiple columns.
 
-Scanned pages require optical character recognition (OCR). The project has not yet selected a conversion engine or defined Markdown quality criteria.
+Scanned pages require optical character recognition (OCR).
+We will evaluate [Docling](docs/wayfinder/decisions/06-engine.md) against the [Markdown requirements](REQUIREMENTS.md#markdown-fidelity).
 
 ## Desktop interface
 

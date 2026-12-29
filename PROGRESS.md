@@ -50,10 +50,27 @@
 - Approved [CPython 3.14.11 and four initial test systems](docs/wayfinder/decisions/10-versions.md). Compatibility checks remain pending.
 - Approved the [11 first-version iterations](ROADMAP.md#approved-sequence) and completed all ten [Wayfinder decisions](docs/wayfinder/MAP.md).
 
-### Current phase
+## 29.12.2026
 
-Planning is complete. Implementation has not started.
+Completed [Iteration 1 — Project setup](docs/iterations/001-setup.md) on Ubuntu with uv 0.14.0.
+
+- Recorded the CPython version in `.python-version` and the dependency versions in `uv.lock`.
+- Configured pytest, Ruff, and mypy in `pyproject.toml`. Excluded `.venv/` from Git.
+- Checked the lock file with `uv lock --check`.
+- Copied only `.python-version`, `pyproject.toml`, and `uv.lock` to a temporary directory.
+- Created a second environment with `uv sync --locked`. Both environments used the same versions.
+
+| Component | Verified version |
+| --- | --- |
+| CPython | 3.14.11 |
+| pytest | 9.2.0 |
+| Ruff | 0.17.8 |
+| mypy | 2.5.0 |
+
+`diff` returned exit code `0`. The original and copied lock files were identical after setup.
+Verification on Fedora, Windows, and macOS remains pending.
 
 ### Next step
 
-Start [Iteration 1 — Project setup](docs/iterations/001-setup.md) when the developer requests implementation.
+Start [Iteration 2 — Output paths and first tests](docs/iterations/002-paths.md).
+Determine the Markdown output path without writing files.
