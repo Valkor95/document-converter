@@ -12,6 +12,7 @@ dev = [
 ]
 
 [tool.pytest]
+pythonpath = ["."]
 testpaths = ["tests"]
 addopts = ["-ra"]
 strict_markers = true

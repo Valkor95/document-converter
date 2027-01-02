@@ -70,7 +70,17 @@ Completed [Iteration 1 — Project setup](docs/iterations/001-setup.md) on Ubunt
 `diff` returned exit code `0`. The original and copied lock files were identical after setup.
 Verification on Fedora, Windows, and macOS remains pending.
 
+## 02.01.2027
+
+Completed [Iteration 2 — Output paths and first tests](docs/iterations/002-paths.md) on Ubuntu.
+
+- Added `get_output_path` to `document_converter/paths.py`. It selects the default or custom output directory without writing files or creating directories.
+- Added six test cases in `tests/test_paths.py` for relative paths, spaces, multiple dots, mixed-case extensions, and custom output directories.
+- Set `pythonpath = ["."]` in `pyproject.toml` so pytest can import `document_converter` from both working directories.
+- All six cases passed with `uv run pytest -v` from the project root and `uv run pytest -v ../tests` from `docs/`.
+- Ruff and mypy reported no errors before the pytest configuration change.
+
 ### Next step
 
-Start [Iteration 2 — Output paths and first tests](docs/iterations/002-paths.md).
-Determine the Markdown output path without writing files.
+Start [Iteration 3 — File validation and overwrite protection](docs/iterations/003-validation.md).
+Reject invalid paths and protect existing files before conversion.

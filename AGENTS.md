@@ -13,9 +13,11 @@
 
 ## Git workflow
 
-1. Create a branch from `main` with the format `<type>/CV<four digits>/<short-hyphenated-description>`.
+Keep `main` unchanged as the initial project template. Use `develop` as the default branch on GitHub.
+
+1. Create a branch from `develop` with the format `<type>/CV<four digits>/<short-hyphenated-description>`.
 2. Use the same type and identifier in the commit message, for example `feat: [CV0001] create UI core for desktop presentation`.
-3. Push the branch and open a pull request against `main`. Leave the merge to the reviewer.
+3. Push the branch and open a pull request against `develop`. Leave the merge to the reviewer.
 
 ## Documentation
 
