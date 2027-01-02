@@ -2,7 +2,8 @@
 
 Local Document Converter is a planned Python application for converting PDF files to Markdown on Windows, Linux, and macOS.
 
-**Project status** — [Iteration 1](docs/iterations/001-setup.md) is complete. We verified the development setup on Ubuntu.
+**Project status** — [Iteration 2](docs/iterations/002-paths.md) is complete.
+The conversion core calculates the Markdown output path without creating files or directories.
 The converter and installation packages are not yet available.
 
 ## Development setup
@@ -28,6 +29,22 @@ The converter and installation packages are not yet available.
    ```
 
 5. Compare the results with the [versions verified in Iteration 1](PROGRESS.md#29122026).
+
+## Output path tests
+
+Run the [output path tests](tests/test_paths.py) from the project root.
+
+```sh
+uv run pytest -v
+```
+
+To check the same paths from a different working directory, run these commands from the project root.
+
+```sh
+cd docs
+uv run pytest -v ../tests
+cd ..
+```
 
 ## First release
 
